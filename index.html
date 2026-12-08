@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cars24</title>
+<style>
+body {
+  background:#101010;color:white;text-align:center;
+  font-family:Arial;padding:30px;
+}
+button {
+  padding:15px 30px;border:0;border-radius:10px;
+  font-size:18px;margin:12px;cursor:pointer;
+}
+#screen {display:none;margin-top:80px}
+h1 {color:red;font-size:42px}
+</style>
+</head>
+<body>
+<h2>Cars24</h2>
+<button onclick="start()">START</button>
+<div id="screen">
+  <h1>⚠ LOW BATTERY</h1>
+  <h1>1%</h1>
+  <p>Your phone battery is very low!</p>
+  <p>Demo only — your real battery is safe.</p>
+  <button onclick="stop()">EXIT</button>
+</div>
+<script>
+function start(){
+ document.getElementById("screen").style.display="block";
+}
+function stop(){
+ document.getElementById("screen").style.display="none";
+}
+</script>
+</body>
+</html>
